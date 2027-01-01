@@ -1,15 +1,17 @@
 # MatatuPulse
 
-A commuter-focused directory for exploring Kenyan public transport routes, stages, indicative fare information, and community-submitted updates.
+A commuter-focused directory for exploring Kenyan public transport routes, stages, indicative fare information and community-submitted updates.
 
-## Important data notes
+## Stack
+- React + JavaScript + Vite
+- Node.js + Express REST API
+- PostgreSQL
+- JWT authentication and bcrypt password hashing
 
-Fare ranges and route entries are illustrative starter data, not official or live transport information. Check the source and last-verified date before relying on any fare. Community updates may be unverified until moderated.
+## Local setup
+1. Copy `backend/.env.example` to `backend/.env` and set a strong `JWT_SECRET`.
+2. Start PostgreSQL with `docker compose up -d db`.
+3. In `backend`, run `npm install`, then `npm run db:init`, then `npm run dev`.
+4. In `frontend`, run `npm install` and `npm run dev`.
 
-## Safety
-
-Only submit updates when safely stopped. Never use the app while driving.
-
-## Project status
-
-This repository is being populated with the React frontend, Express API, PostgreSQL schema, and deployment documentation.
+Seed route and fare entries are illustrative only, not official or live. Confirm route details and fares locally. Community updates are unverified until reviewed. Only submit updates when safely stopped; never use the app while driving.
